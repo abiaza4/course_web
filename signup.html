@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MEGA D</title>
+  </head>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      background-image: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+      background-size: cover;
+    }
+    .container {
+      width: 50%;
+      margin: auto;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background-color: #f9f9f9;
+      box-shadow: 5px 18px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .input1[type="text"],
+    .input1[type="email"] {
+      width: 96%;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .field {
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      padding: 10px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+      font-family: "Times New Roman", Times, serif;
+      padding: 20px;
+      font-size: 36px;
+    }
+  </style>
+  <body>
+    <h1>Sign Up</h1>
+    <br />
+    <div class="container">
+      <form action="">
+        <label for="name">Username:</label><br /><br />
+        <input type="text" id="name" name="name" class="input1" /><br /><br />
+        <label for="email">Email:</label><br /><br />
+        <input type="text" id="email" name="email" class="input1" /><br /><br />
+        <label for="password">Password:</label><br /><br />
+        <input
+          type="text"
+          id="password"
+          name="password"
+          class="input1"
+        /><br /><br />
+
+        <input
+          type="signUp"
+          value="Sign Up"
+          style="
+            background-color: #4caf50;
+            color: white;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 10%;
+            font-size: 15px;
+            font-family: &quot;Times New Roman&quot;, Times, serif;
+          "
+        />
+        <br /><br />
+        Already have an account? <a href="./login.html">Login</a>
+
+        <a href="./index.html">Home</a>
+      </form>
+    </div>
+  </body>
+</html>
